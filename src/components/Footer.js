@@ -17,7 +17,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 mb-32">
           <div className="lg:col-span-6">
             <h2 className="text-4xl font-extralight tracking-tighter text-zinc-900 mb-8 ">
-              Magmercy<span className=" ml-1 text-zinc-400">Apartments</span>
+              {naijaStaysData.businessName}
             </h2>
             <p className="max-w-md text-sm text-zinc-500 leading-relaxed font-light">
               A private beachfront retreat designed for rest, privacy,
@@ -80,7 +80,7 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row justify-between items-center gap-8 pt-12 border-t border-zinc-100">
           <div className="order-2 md:order-1">
             <p className="text-[10px] tracking-[0.2em] uppercase text-zinc-400">
-              © {year} Magmercy Apartments — <span className="italic">Elevated Living</span>
+              © {year} {naijaStaysData.businessName}
             </p>
           </div>
 

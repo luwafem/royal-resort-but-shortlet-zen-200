@@ -42,7 +42,7 @@ const Header = () => {
               <span className={`text-2xl font-extralight tracking-tighter transition-colors duration-500 ${
                 isScrolled ? 'text-zinc-900' : 'text-white'
               }`}>
-                Magmercy<span className="font-medium ml-1">Apartments</span>
+                {naijaStaysData.businessName}
               </span>
               <span className={`text-[8px] tracking-[0.6em] uppercase transition-colors duration-500 ${
                 isScrolled ? 'text-zinc-400' : 'text-white/50'
@@ -164,7 +164,7 @@ const Header = () => {
 
             {/* Bottom Brand Stamp */}
             <div className="p-10 opacity-20">
-              <span className="text-xs tracking-[1em] uppercase">Magmercy Apartments © 2026</span>
+              <span className="text-xs tracking-[1em] uppercase">{naijaStaysData.businessName} © 2026</span>
             </div>
           </motion.div>
         )}

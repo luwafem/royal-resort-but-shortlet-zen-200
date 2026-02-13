@@ -1,25 +1,27 @@
 export const naijaStaysData = {
   seo: {
-    title: "Magmercy Apartments | Premium Shortlet Apartments & Villas in Nigeria",
-    description: "Experience luxury living with Magmercy Apartments  - premium shortlet apartments, serviced apartments, and luxury villas across Nigeria's major cities. Book your perfect stay today.",
+    title: "Hayorttas Apartments | Premium Shortlet Apartments & Villas in Nigeria",
+    description: "Experience luxury living with Hayorttas Apartments  - premium shortlet apartments, serviced apartments, and luxury villas across Nigeria's major cities. Book your perfect stay today.",
     keywords: "shortlet apartments Nigeria, serviced apartments Lagos, vacation rentals Abuja, luxury apartments Port Harcourt, monthly rentals Nigeria",
-    canonical: "https://magmercyapartments.ng",
+    canonical: "https://Hayorttasapartments.ng",
     ogImage: "/og-image.jpg"
   },
   
+  businessName: "Hayorttas Apartments",   // ✅ Added business name
+  
   contact: {
-  phone: "+2349061234567",  // Remove spaces from phone numbers
-  whatsapp: "2349061234567",  // Remove + sign for WhatsApp
-  email: "bookings@magmercyapartments.ng",
-  address: "3A Bourdillon Road, Ikoyi, Lagos, Nigeria",
-  workingHours: "24/7 Booking Support"
-},
+    phone: "+2349061234567",
+    whatsapp: "2349061234567",
+    email: "bookings@Hayorttasapartments.ng",
+    address: "3A Bourdillon Road, Ikoyi, Lagos, Nigeria",
+    workingHours: "24/7 Booking Support"
+  },
   
   socialLinks: {
-    instagram: "https://instagram.com/magmercyapartments",
-    twitter: "https://twitter.com/magmercyapartments",
-    facebook: "https://facebook.com/magmercyapartments",
-    airbnb: "https://airbnb.com/users/show/magmercyapartments"
+    instagram: "https://instagram.com/Hayorttasapartments",
+    twitter: "https://twitter.com/Hayorttasapartments",
+    facebook: "https://facebook.com/Hayorttasapartments",
+    airbnb: "https://airbnb.com/users/show/Hayorttasapartments"
   },
   
   cities: [

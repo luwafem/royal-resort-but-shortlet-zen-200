@@ -2,8 +2,8 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 
 export const SEO = ({ title, description, image, keywords }) => {
-  const defaultTitle = "Magmercy Apartments  | Premium Shortlet Accommodations";
-  const defaultDescription = "Experience luxury living with Magmercy Apartments  - premium shortlet apartments, serviced apartments, and luxury villas across Nigeria.";
+  const defaultTitle = "Premium Shortlet Accommodations";
+  const defaultDescription = "Experience luxury living with premium shortlet apartments, serviced apartments, and luxury villas across Nigeria.";
   const defaultImage = "/og-image.jpg";
   
   return (

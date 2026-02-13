@@ -39,7 +39,7 @@ const Home = () => {
     return () => clearInterval(timer);
   }, []);
 
-  const whatsappMsg = encodeURIComponent("Hello Magmercy Apartments 👋\n\nI’d like help booking a premium shortlet.");
+  const whatsappMsg = encodeURIComponent("Hello 👋\n\nI’d like help booking a premium shortlet.");
 
   return (
     <div className="bg-white text-zinc-900 selection:bg-zinc-900 selection:text-white">
@@ -68,7 +68,7 @@ const Home = () => {
               animate={{ opacity: 1, y: 0 }}
               className="uppercase tracking-[0.6em] text-[10px] text-white/90 mb-6 font-bold"
             >
-              Elevated Living by Magmercy Apartments
+              Elevated Living by {naijaStaysData.businessName}
             </motion.p>
 
             <motion.h1 

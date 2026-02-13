@@ -48,7 +48,7 @@ const PropertyDetails = () => {
   return (
     <div className="bg-white selection:bg-zinc-900 selection:text-white">
       <SEO
-        title={`${property.name} | Magmercy Apartments`}
+        title={`${property.name} | ${naijaStaysData.businessName}`}
         description={property.description}
         image={property.images[0]}
       />

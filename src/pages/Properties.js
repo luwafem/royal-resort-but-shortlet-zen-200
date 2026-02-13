@@ -59,7 +59,7 @@ const Properties = () => {
   return (
     <div className="bg-white min-h-screen selection:bg-zinc-900 selection:text-white">
       <SEO
-        title="The Collection | NAVA CREST"
+        title={`The collection | ${naijaStaysData.businessName}`}
         description="Hand-picked premium shortlets across Nigeria’s finest locations"
         image={allProperties[0]?.images[0]}
       />

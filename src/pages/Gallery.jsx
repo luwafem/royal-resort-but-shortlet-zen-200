@@ -30,7 +30,7 @@ const Gallery = () => {
   return (
     <div className="bg-[#FCFBFA] min-h-screen">
       <SEO 
-        title="Visual Journal | Atlantic Shores"
+        title={`Visual Journal | ${naijaStaysData.businessName}`}
         description="A curated collection of coastal moments and architectural excellence."
         image={featuredItem.src}
       />
